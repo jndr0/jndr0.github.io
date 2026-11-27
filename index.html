@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alejandro Peñalver</title>
+  <meta name="description" content="Alejandro Peñalver Sánchez (jndr0): pentester in training, master's in offensive security, preparing for the OSCP.">
+  <meta name="theme-color" content="#252627">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,300..700&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#term-in" id="skip">Skip to terminal</a>
+  <header class="top">
+    <span class="logo" aria-hidden="true">jndr0</span>
+    <h1 class="top__name">Alejandro Peñalver Sánchez</h1>
+  </header>
+
+  <main class="main">
+    <aside class="side panel">
+      <h2 class="panel__head" id="nav-title">~/</h2>
+      <nav class="nav" id="nav" aria-labelledby="nav-title"></nav>
+    </aside>
+
+    <section class="term panel" aria-labelledby="term-title">
+      <h2 class="panel__head" id="term-title">zsh: visitor@alejandro</h2>
+      <div class="term__body" id="term-body">
+        <div id="term-out" role="log" aria-live="polite"></div>
+        <form class="term__input" id="term-form" autocomplete="off">
+          <label for="term-in" class="prompt" id="prompt"></label>
+          <input id="term-in" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" enterkeyhint="go" readonly>
+        </form>
+      </div>
+    </section>
+
+    <aside class="scan panel" aria-label="Info">
+      <section class="quick" aria-labelledby="quick-title">
+        <h2 class="panel__head" id="quick-title">Quick actions</h2>
+        <div class="quick__body" data-copy-scope>
+          <span class="email quick__email" id="quick-email"></span>
+          <span class="copy-row">
+            <button type="button" class="btn" data-copy="email" id="quick-copy"></button>
+            <a class="btn" href="cv.pdf" download="Alejandro_Penalver_Sanchez_CV.pdf" id="quick-cv"></a>
+            <span class="copy-status" role="status"></span>
+          </span>
+          <div class="quick__links">
+            <a href="https://jndr0.gitlab.io/" target="_blank" rel="noopener" id="link-writeups">writeups ↗</a>
+            <a href="https://www.linkedin.com/in/alejandrops/" target="_blank" rel="noopener">linkedin ↗</a>
+            <a href="https://gitlab.com/jndr0" target="_blank" rel="noopener">gitlab ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="now" aria-labelledby="now-title">
+        <h2 class="panel__head" id="now-title">Status</h2>
+        <dl class="now__list" id="now-list"></dl>
+      </section>
+
+      <h2 class="panel__head" id="scan-title">Live scan</h2>
+      <!-- Decorative: a fake scan of a lab network, hidden from screen readers. -->
+      <div class="scan__body" aria-hidden="true">
+        <div class="scan__out" id="scan-out"></div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="status">
+    <span class="status__mode">jndr0</span>
+    <span class="status__path" id="status-path">~</span>
+    <span class="status__spacer"></span>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="es">ES</button>
+    </div>
+    <span class="clock" id="clock"></span>
+  </footer>
+
+  <div class="boot" id="boot" hidden>
+    <pre class="boot__text" id="boot-text"></pre>
+    <p class="boot__skip" id="boot-skip"></p>
+  </div>
+
+  <noscript>
+    <div class="noscript">
+      <p>Alejandro Peñalver Sánchez (jndr0). Pentester in training, master's in offensive security, preparing for the OSCP.</p>
+      <p>Email: penalversanchezalejandro@gmail.com. <a href="https://www.linkedin.com/in/alejandrops/">LinkedIn</a>. <a href="https://jndr0.gitlab.io/">Writeups</a>.</p>
+    </div>
+  </noscript>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
