@@ -6,7 +6,7 @@ window.SITE = {
 
   // Files that sit directly in ~ next to the folders.
   rootFiles: [
-    { name: { en: "cv.pdf", es: "cv.pdf" }, href: "cv.pdf", download: "Alejandro_Penalver_Sanchez_CV.pdf" }
+    { name: { en: "cv.pdf", es: "cv.pdf" }, href: "Alejandro_Penalver_Sanchez_CV.pdf", download: "Alejandro_Penalver_Sanchez_CV.pdf" }
   ],
 
   dirs: [
@@ -265,7 +265,7 @@ window.SITE = {
     <span class="copy-row"><button type="button" class="btn" data-copy="email">Copy email</button><span class="copy-status" role="status"></span></span></dd></div>
   <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/alejandrops/" target="_blank" rel="noopener">linkedin.com/in/alejandrops</a></dd></div>
   <div><dt>GitLab</dt><dd><a href="https://gitlab.com/jndr0" target="_blank" rel="noopener">gitlab.com/jndr0</a></dd></div>
-  <div><dt>CV</dt><dd><a href="cv.pdf" download="Alejandro_Penalver_Sanchez_CV.pdf">Download CV (PDF)</a></dd></div>
+  <div><dt>CV</dt><dd><a href="Alejandro_Penalver_Sanchez_CV.pdf" download="Alejandro_Penalver_Sanchez_CV.pdf">Download CV (PDF)</a></dd></div>
 </dl>
 <p>Based in Cartagena, Spain. Available to start now.</p>`,
             es: `
@@ -275,7 +275,7 @@ window.SITE = {
     <span class="copy-row"><button type="button" class="btn" data-copy="email">Copiar correo</button><span class="copy-status" role="status"></span></span></dd></div>
   <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/alejandrops/" target="_blank" rel="noopener">linkedin.com/in/alejandrops</a></dd></div>
   <div><dt>GitLab</dt><dd><a href="https://gitlab.com/jndr0" target="_blank" rel="noopener">gitlab.com/jndr0</a></dd></div>
-  <div><dt>CV</dt><dd><a href="cv.pdf" download="Alejandro_Penalver_Sanchez_CV.pdf">Descargar CV (PDF)</a></dd></div>
+  <div><dt>CV</dt><dd><a href="Alejandro_Penalver_Sanchez_CV.pdf" download="Alejandro_Penalver_Sanchez_CV.pdf">Descargar CV (PDF)</a></dd></div>
 </dl>
 <p>Vivo en Cartagena, España. Disponibilidad inmediata.</p>`
           }
