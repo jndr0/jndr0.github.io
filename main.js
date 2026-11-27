@@ -593,15 +593,21 @@
     boot.addEventListener("pointerdown", skip, { once: true });
 
     const width = 34;
+    // Each check prints its label first and its result a moment later, like a slow BIOS.
     for (const [label, value] of ui().boot) {
       const row = el("span");
-      row.append(value ? (label + " ").padEnd(width, ".") + " " : label);
-      if (value) row.append(el("span", "ok", value));
-      row.append("\n");
       text.append(row);
-      await wait(reduce ? 90 : 160 + Math.random() * 150);
+      if (value) {
+        row.append(label + " ");
+        await wait(reduce ? 60 : 250 + Math.random() * 250);
+        row.append("".padEnd(Math.max(1, width - label.length - 1), ".") + " ", el("span", "ok", value));
+      } else {
+        row.append(label);
+      }
+      row.append("\n");
+      await wait(reduce ? 90 : 300 + Math.random() * 250);
     }
-    await wait(400);
+    await wait(reduce ? 400 : 1200);
 
     removeEventListener("keydown", skip);
     boot.hidden = true;
